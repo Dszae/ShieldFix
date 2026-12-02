@@ -5,7 +5,7 @@ import {
   type ToContent,
   type ToContentResponseMap,
 } from '../shared/messages';
-
+//dipesh sapkota
 export interface TabsGateway {
   getUrl(tabId: number): Promise<string | null>;
   send<T extends ToContent['type']>(
